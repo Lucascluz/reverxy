@@ -163,27 +163,6 @@ make lint
 make mod-tidy
 ```
 
-## 📊 What This Demonstrates to Recruiters
-
-### Backend/Systems Engineering
-- Proficiency with Go's standard library (net/http, sync, context, time)
-- Understanding of networking fundamentals (HTTP, TCP connection management)
-- Experience with concurrent programming patterns and pitfalls
-- Knowledge of proxy/load balancer algorithms and trade-offs
-
-### Cloud-Native/DevOps
-- Containerization best practices (multi-stage builds, non-root users)
-- Configuration management for dynamic environments
-- Observability patterns (logs, metrics, health checks)
-- Familiarity with Kubernetes deployment patterns
-
-### Software Craftsmanship
-- Clean, readable code with meaningful naming
-- Comprehensive inline documentation for complex logic
-- Proper error handling and propagation
-- Defensive programming practices (input validation, bounds checking)
-- Testability through dependency injection and interfaces
-
 ## 🔮 Future Enhancements
 
 This foundation could be extended with:
